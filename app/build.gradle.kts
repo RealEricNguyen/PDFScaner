@@ -52,4 +52,5 @@ dependencies {
     implementation ("androidx.camera:camera-lifecycle:1.4.2")
     implementation ("androidx.camera:camera-view:1.4.2")
     implementation("com.vanniktech:android-image-cropper:4.6.0")
+    implementation ("com.quickbirdstudios:opencv:4.5.3.0")
 }

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/txtPages"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="20sp"
+        android:padding="16dp"/>
+
+    <ListView
+        android:id="@+id/listPages"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+    <EditText
+        android:id="@+id/edtPdfName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="MyDocument"/>
+
+    <Button
+        android:id="@+id/btnCreatePdf"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Create PDF"/>
+    <Button
+        android:id="@+id/btnSharePdf"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Share PDF"/>
+</LinearLayout>

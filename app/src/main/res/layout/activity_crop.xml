@@ -5,17 +5,36 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent">
 
+    <!-- IMAGE CROPPER -->
     <com.canhub.cropper.CropImageView
         android:id="@+id/cropImageView"
         android:layout_width="match_parent"
         android:layout_height="match_parent"/>
 
+    <!-- AUTO CROP BUTTON -->
+    <Button
+        android:id="@+id/btnAutoCrop"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Auto Crop"
+        android:layout_gravity="bottom|start"
+        android:layout_margin="24dp"/>
+
+    <!-- SAVE BUTTON -->
     <Button
         android:id="@+id/btnSaveCrop"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Save"
-        android:layout_gravity="bottom|center"
+        android:layout_gravity="bottom|end"
         android:layout_margin="24dp"/>
+
+    <!-- LOADING SPINNER -->
+    <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:visibility="gone"
+        android:layout_gravity="center"/>
 
 </FrameLayout>
